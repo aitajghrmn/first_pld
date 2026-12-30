@@ -1,4 +1,4 @@
-Aitaj Gahraman
-Sahil Shahverdiyev
+Aitaj Gahraman - team leader
+Sahil Shahverdiyev 
 YUsif Muradzade
 
